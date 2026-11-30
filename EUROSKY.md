@@ -26,3 +26,4 @@ eurosky-infra builds the replicas on their hosts from a pinned commit of this br
 
 | Change | Files | Upstream |
 | ------ | ----- | -------- |
+| DID documents keep verification methods whose key type atcrypto can't parse (such as the Ed25519 keys some apps add) instead of failing with a 500, as plc.directory does. | `didplc/operation.go`, `didplc/operation_test.go`, `replica/server_test.go` | [#53](https://github.com/did-method-plc/go-didplc/pull/53), open |
